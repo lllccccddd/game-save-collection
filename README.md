@@ -1,35 +1,54 @@
 # 各类游戏存档
 
-玩家自制，免费分享。先选游戏，再点存档名看布局、物品清单和安装步骤。每个存档任选一种下载方式即可。
+《饥荒联机版》7 个独立世界和《泰拉瑞亚》七箱装备库，玩家自制，免费分享。**点「下载 ZIP」直接下载，点存档名看玩法。** 每个包都含 Windows 一键导入工具、手动安装文件和说明，需自备游戏本体。
 
-[饥荒联机版](./饥荒联机版/)　·　[泰拉瑞亚](./泰拉瑞亚/)　·　[全部下载文件](https://github.com/lllccccddd/game-save-collection/releases)　·　[反馈问题](https://github.com/lllccccddd/game-save-collection/issues)
+[查看全部下载文件](https://github.com/lllccccddd/game-save-collection/releases/tag/v1.1.0)　·　[SHA-256 校验清单](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/SHA256SUMS.txt)　·　[反馈问题](https://github.com/lllccccddd/game-save-collection/issues)
 
-## [饥荒联机版](./饥荒联机版/)
+## 饥荒联机版 · 合集
 
-| 存档与图文介绍 | 适合怎么玩 | Windows 下载 |
-|:---|:---|:---|
-| **[环形基地](./饥荒联机版/环形基地/)** | 开局有 16 个功能区，环路连接仓库、厨房、菜园和牧场。所有 Boss 都没打。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-StarCity.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-StarCity.zip) |
-| **[农场小院](./饥荒联机版/农场小院/)** | 出生点旁有 12 块菜地、6 口锅、分类仓库和牧场，适合喜欢小基地的玩家。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-FourSeasons.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-FourSeasons.zip) |
+每个世界都有独立文件夹。只想玩其中一张地图，可以直接往下选单包。
+
+| 主题 | 包含的存档 | Windows | 大小 |
+| :-- | :-- | :-- | --: |
+| 两座基地 | 环形基地、农场小院 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Bases.zip) | 6.06 MB |
+| 开荒、种植与狩猎 | 通用开荒营地、沃姆伍德菜园、薇格弗德狩猎营地 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Starter-Farm-Hunt.zip) | 6.33 MB |
+| 蜘蛛与鱼人 | 韦伯蜘蛛营地、沃特鱼人村 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Webber-Wurt.zip) | 4.16 MB |
+
+## [饥荒联机版](./饥荒联机版/) · 单个世界
+
+| 存档与介绍 | 开局有什么 | Windows | 大小 |
+| :-- | :-- | :-- | --: |
+| [环形基地](./饥荒联机版/环形基地/) | 从出生门出发，沿环路探索 16 个功能区。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-StarCity.zip) | 3.95 MB |
+| [农场小院](./饥荒联机版/农场小院/) | 菜地、厨房、分类仓库和牧场都在出生点旁。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-FourSeasons.zip) | 2.08 MB |
+| [通用开荒营地](./饥荒联机版/通用开荒营地/) | 从第一份肉丸学起，用两口锅和基础工具准备过冬。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Starter.zip) | 2.18 MB |
+| [沃姆伍德菜园](./饥荒联机版/沃姆伍德菜园/) | 多两块试种田，用玉米、茄子和堆肥桶练习种菜。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Wormwood.zip) | 2.10 MB |
+| [薇格弗德狩猎营地](./饥荒联机版/薇格弗德狩猎营地/) | 守着三个兔洞布陷阱，提前给远行备好肉干。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Wigfrid.zip) | 2.01 MB |
+| [韦伯蜘蛛营地](./饥荒联机版/韦伯蜘蛛营地/) | 去石路尽头的两座蜘蛛巢，用怪物肉招募蜘蛛。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Webber.zip) | 2.07 MB |
+| [沃特鱼人村](./饥荒联机版/沃特鱼人村/) | 从三座鱼人屋起步，带上蔬菜招募鱼人。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/DST-Wurt.zip) | 2.06 MB |
+
+这些是本地离线世界，含地表和洞穴，无需额外模组。推荐角色需在自己的账号上可用。五个开荒及角色主题包还附有《开荒指南.html》，可以离线查看营地布局和第一年的目标。
 
 ## [泰拉瑞亚](./泰拉瑞亚/)
 
-| 存档与图文介绍 | 适合怎么玩 | Windows 下载 |
-|:---|:---|:---|
-| **[七箱装备库](./泰拉瑞亚/七箱装备库/)** | 五个职业各一箱，另有毕业饰品和物资箱。原版 PC 1.4.6.2，使用非旅途角色。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.zip) |
+| 存档与介绍 | 开局有什么 | Windows | 大小 |
+| :-- | :-- | :-- | --: |
+| [七箱装备库](./泰拉瑞亚/七箱装备库/) | 五箱职业装备，另有饰品箱和物资箱。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/Terraria-StarVault.zip) | 2.41 MB |
 
-## 下载和安装
+适用于原版 PC 1.4.6.2。请用非旅途角色进入。
 
-- **一键导入**　先备份存档、退出游戏，在 Windows 上运行对应的 EXE。《饥荒联机版》需要先登录 Steam。安装器未签名，不想运行 EXE 可选手动安装。
-- **手动安装**　直接下载对应的 ZIP，解压后按「导入说明.txt」操作。不要合并或覆盖已有世界。
-- **从仓库取存档**　按「游戏名 → 存档名」打开文件夹，里面有手动安装包和导览图。「Code → Download ZIP」会打包整个仓库。
-- **核对文件**　[查看本期 SHA-256 校验值](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/SHA256SUMS.txt)。不需要提供账号或密码。
+## 怎么进入世界
 
-## 版本与反馈
+1. **备份并退出游戏。** 下载 ZIP 后右键选择「全部解压」。如果下载了合集，打开要玩的那个中文文件夹。
+2. **导入存档。** 在解压后的文件夹中双击「存档名_双击导入.exe」。工具未签名。也可以按《安装说明.txt》复制「手动安装」里的存档，两种方法选一种即可。请勿合并或覆盖已有世界。
+3. **自己打开游戏。** 按下表进入刚导入的世界。
 
+| 游戏 | 进入方法 |
+| :-- | :-- |
+| 饥荒联机版 | 建议导入前登录 Steam。选择「创建游戏 → 对应存档 → 回到世界」，如出现离线提示，确认后选角色。 |
+| 泰拉瑞亚 | 选择「单人模式 → 非旅途角色 → 七箱装备库」。请使用原版的本地世界目录。 |
 
+如果直链打不开，可以在仓库中依次打开游戏和存档文件夹，选择对应的 ZIP，再点 **Download raw file**。顶部的「Code → Download ZIP」会下载整个仓库。
 
-本次用 Windows 上的 Steam 版《饥荒联机版》本地服务端和原版 Terraria 1.4.6.2 测试了世界加载。手机、主机、模组版和其他版本的兼容性未验证。配图为示意图。
+手机、主机、模组版及其他版本的兼容性未验证。遇到问题请在 [Issues](https://github.com/lllccccddd/game-save-collection/issues) 写明游戏版本、存档名和出错步骤，截图请遮住个人信息。
 
-遇到问题请在 Issues 里写明游戏版本、存档名和出错步骤。发截图前请遮住个人信息，不要上传整个账号目录。
-
-玩家自制，非官方作品，与游戏开发商无隶属关系。下载包仅含存档及相关工具或说明，不含游戏本体和个人角色。
+非官方作品，与游戏开发商无隶属关系。存档不含游戏本体和个人角色。

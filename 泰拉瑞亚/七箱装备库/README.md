@@ -2,9 +2,7 @@
 
 [各类游戏存档](../../) › [泰拉瑞亚](../) › 七箱装备库
 
-**[下载 Windows 一键导入器](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.exe)　·　[下载手动安装包](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.zip)**
-
-先关闭游戏并备份存档。导入器未签名，也可以只下载 ZIP，按包内说明手动导入。
+**[下载七箱装备库 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/Terraria-StarVault.zip)**　·　Windows 原版 PC 1.4.6.2，使用非旅途角色。
 
 **经典小世界，出生就在第 4 和第 5 箱之间。** 从左到右共 7 只主题箱子，按需取用，物品取走后不会自动补充。
 
@@ -18,11 +16,13 @@
 | 06 | 毕业饰品 | 天界星盘、翱翔徽章、泰拉闪耀靴、盾牌和机动工具 |
 | 07 | 核心物资 | 木材和石块各 9999，矿石、金属锭、四柱碎片和药水 |
 
-**进入世界**
+## 导入和进入游戏
 
-1. 退出游戏，打开 Terraria-StarVault.exe，确认世界目录后点「一键安装」。如果没有本地世界，先在原版游戏里创建一个世界并保存退出。
-2. 打开游戏，选择「单人模式 → 非旅途角色 → 七箱装备库」。手动安装只需把 ZIP 内的 StarVault.wld 放到原版的 Worlds 文件夹。
+1. 备份已有存档并退出游戏。完整解压 ZIP，双击「七箱装备库_双击导入.exe」。如需指定存档目录，按住 Shift 再双击。
+2. 导入完成后自行启动原版《泰拉瑞亚》，选择「单人模式 → 非旅途角色 → 七箱装备库」。
 3. 取物后保存并退出，再用同一个角色回自己的世界。
+
+导入工具未签名。如想手动安装，请跳过 EXE，按《安装说明.txt》将「手动安装」里的 `StarVault.wld` 复制到系统文档下的 `My Games\Terraria\Worlds`。如已有同名文件、世界或备份，请停止复制，以免覆盖进度。不要放入 tModLoader 或 Steam 云目录。
 
 <details>
 <summary>展开查看七箱物品清单</summary>

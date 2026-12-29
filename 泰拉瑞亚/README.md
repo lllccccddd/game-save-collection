@@ -2,8 +2,10 @@
 
 [返回各类游戏存档](../)
 
-| 存档与图文介绍 | 适合怎么玩 | Windows 下载 |
-|:---|:---|:---|
-| **[七箱装备库](./七箱装备库/)** | 五个职业各一箱，另有毕业饰品和物资箱。原版 PC 1.4.6.2，使用非旅途角色。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.zip) |
+## [七箱装备库](./七箱装备库/)
 
-每个存档文件夹都有说明、配图和手动安装包。请先备份已有存档，关闭游戏再导入。
+**[下载七箱装备库 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/Terraria-StarVault.zip)**　·　Windows 原版 PC 1.4.6.2，使用非旅途角色。
+
+出生点就在第 4 和第 5 箱之间。战士、法师、射手、召唤师和哨兵装备各占一箱，另有毕业饰品和物资箱。[查看七箱清单和物品图](./七箱装备库/)
+
+备份已有存档并退出游戏，完整解压 ZIP，双击「七箱装备库_双击导入.exe」。导入工具未签名，也可以按《安装说明.txt》手动复制世界文件。导入后自行启动原版游戏，选择「单人模式 → 非旅途角色 → 七箱装备库」。
