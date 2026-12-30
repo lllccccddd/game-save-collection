@@ -8,21 +8,21 @@
 
 | 存档与图文介绍 | 适合怎么玩 | Windows 下载 |
 |:---|:---|:---|
-| **[星环王城](./饥荒联机版/星环王城/)** | 秋季第一天住进王城。八条大道、16 个街区，装备备齐，Boss 留给你打。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/DST-StarCity.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/DST-StarCity.zip) |
-| **[四季庄园](./饥荒联机版/四季庄园/)** | 喜欢紧凑小家的可以选这张。出生点旁有菜园、厨房、仓库和牧场。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/DST-FourSeasons.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/DST-FourSeasons.zip) |
+| **[环形基地](./饥荒联机版/环形基地/)** | 开局有 16 个功能区，环路连接仓库、厨房、菜园和牧场。所有 Boss 都没打。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-StarCity.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-StarCity.zip) |
+| **[农场小院](./饥荒联机版/农场小院/)** | 出生点旁有 12 块菜地、6 口锅、分类仓库和牧场，适合喜欢小基地的玩家。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-FourSeasons.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/DST-FourSeasons.zip) |
 
 ## [泰拉瑞亚](./泰拉瑞亚/)
 
 | 存档与图文介绍 | 适合怎么玩 | Windows 下载 |
 |:---|:---|:---|
-| **[七星武库](./泰拉瑞亚/七星武库/)** | 五个职业各一箱，另有毕业饰品和物资箱。原版 PC 1.4.6.2，使用非旅途角色。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/Terraria-StarVault.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/Terraria-StarVault.zip) |
+| **[七箱装备库](./泰拉瑞亚/七箱装备库/)** | 五个职业各一箱，另有毕业饰品和物资箱。原版 PC 1.4.6.2，使用非旅途角色。 | [一键导入](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.exe) · [手动安装](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/Terraria-StarVault.zip) |
 
 ## 下载和安装
 
 - **一键导入**　先备份存档、退出游戏，在 Windows 上运行对应的 EXE。《饥荒联机版》需要先登录 Steam。安装器未签名，不想运行 EXE 可选手动安装。
 - **手动安装**　直接下载对应的 ZIP，解压后按「导入说明.txt」操作。不要合并或覆盖已有世界。
 - **从仓库取存档**　按「游戏名 → 存档名」打开文件夹，里面有手动安装包和导览图。「Code → Download ZIP」会打包整个仓库。
-- **核对文件**　[查看本期 SHA-256 校验值](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.0/SHA256SUMS.txt)。不需要提供账号或密码。
+- **核对文件**　[查看本期 SHA-256 校验值](https://github.com/lllccccddd/game-save-collection/releases/download/v1.0.1/SHA256SUMS.txt)。不需要提供账号或密码。
 
 ## 版本与反馈
 
