@@ -1,8 +1,10 @@
 # 各类游戏存档
 
-《饥荒联机版》7 个独立世界和《泰拉瑞亚》七箱装备库，玩家自制，免费分享。**点「下载 ZIP」直接下载，点存档名看玩法。** 每个包都含 Windows 一键导入工具、手动安装文件和说明，需自备游戏本体。
+《饥荒联机版》7 个独立世界和《泰拉瑞亚》月栖之境、七箱装备库，玩家自制，免费分享。**点「下载 ZIP」直接下载，点存档名看玩法。** 每个包都含 Windows 一键导入工具、手动安装文件和说明，需自备游戏本体。
 
-[查看全部下载文件](https://github.com/lllccccddd/game-save-collection/releases/tag/v1.1.0)　·　[SHA-256 校验清单](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/SHA256SUMS.txt)　·　[反馈问题](https://github.com/lllccccddd/game-save-collection/issues)
+**[下载《泰拉瑞亚》月栖之境 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.2.0/Terraria-Moonrest.zip)**　·　大师模式，一个 Boss 都没打过。城镇、11 座晶塔和铁路已经建好。
+
+[月栖之境 v1.2.0](https://github.com/lllccccddd/game-save-collection/releases/tag/v1.2.0)　·　[本期 SHA-256](https://github.com/lllccccddd/game-save-collection/releases/download/v1.2.0/SHA256SUMS.txt)　·　[饥荒合集及七箱装备库 v1.1.0](https://github.com/lllccccddd/game-save-collection/releases/tag/v1.1.0)　·　[旧版 SHA-256](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/SHA256SUMS.txt)　·　[反馈问题](https://github.com/lllccccddd/game-save-collection/issues)
 
 ## 饥荒联机版 · 合集
 
@@ -32,6 +34,7 @@
 
 | 存档与介绍 | 开局有什么 | Windows | 大小 |
 | :-- | :-- | :-- | --: |
+| [月栖之境](./泰拉瑞亚/月栖之境/) | 大师模式，零 Boss 进度。城镇已入住，两片天然猩红之地已设隔离带。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.2.0/Terraria-Moonrest.zip) | 8.66 MB |
 | [七箱装备库](./泰拉瑞亚/七箱装备库/) | 五箱职业装备，另有饰品箱和物资箱。 | [下载 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/Terraria-StarVault.zip) | 2.41 MB |
 
 适用于原版 PC 1.4.6.2。请用非旅途角色进入。
@@ -45,7 +48,7 @@
 | 游戏 | 进入方法 |
 | :-- | :-- |
 | 饥荒联机版 | 建议导入前登录 Steam。选择「创建游戏 → 对应存档 → 回到世界」，如出现离线提示，确认后选角色。 |
-| 泰拉瑞亚 | 选择「单人模式 → 非旅途角色 → 七箱装备库」。请使用原版的本地世界目录。 |
+| 泰拉瑞亚 | 选择「单人模式 → 非旅途角色」，进入「月栖之境」或「七箱装备库」。请使用原版的本地世界目录。 |
 
 如果直链打不开，可以在仓库中依次打开游戏和存档文件夹，选择对应的 ZIP，再点 **Download raw file**。顶部的「Code → Download ZIP」会下载整个仓库。
 

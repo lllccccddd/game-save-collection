@@ -2,6 +2,14 @@
 
 [返回各类游戏存档](../)
 
+## [月栖之境](./月栖之境/)
+
+**[下载月栖之境 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.2.0/Terraria-Moonrest.zip)**　·　Windows Steam 原版 PC 1.4.6.2，大型猩红世界。
+
+**大师模式，一个 Boss 都没打过。** 居民已入住，11 座晶塔和铁路都已建好。主城的分类箱和战利品展位留给你慢慢填。两片天然猩红之地已设隔离带，首次击败血肉墙时新生成的 V 形转化带仍可能穿过隔离区。[查看开荒指南和可选地图说明](./月栖之境/)
+
+备份存档、退出游戏，完整解压 ZIP，双击「月栖之境_双击导入.exe」。工具未签名，也可以按《安装说明.txt》手动复制世界文件。进入原版游戏，选择「单人模式 → 非旅途角色 → 月栖之境」。
+
 ## [七箱装备库](./七箱装备库/)
 
 **[下载七箱装备库 ZIP](https://github.com/lllccccddd/game-save-collection/releases/download/v1.1.0/Terraria-StarVault.zip)**　·　Windows 原版 PC 1.4.6.2，使用非旅途角色。
